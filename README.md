@@ -2,7 +2,7 @@
 hackerone "in-scope" domains
 
 `python3 hackerone.py`
-## Domains with Bounties (Last Updated Sat Dec  5 06:22:05 UTC 2026)
+## Domains with Bounties (Last Updated Sun Dec  6 06:07:14 UTC 2026)
 ```
 *.payoneer.com
 cruises.priceline.com
