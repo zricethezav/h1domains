@@ -2,7 +2,7 @@
 hackerone "in-scope" domains
 
 `python3 hackerone.py`
-## Domains with Bounties (Last Updated Wed Dec 16 11:19:12 UTC 2026)
+## Domains with Bounties (Last Updated Thu Dec 17 04:52:59 UTC 2026)
 ```
 *.paddypower.it
 identity-server-ping-uat.nba.com
